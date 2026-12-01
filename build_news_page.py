@@ -16,7 +16,7 @@ CSS = """
 --line:#e5e3dc;--accent:#a8342a;--soft:#f6ebe8;--blue:#2c4a6e;--bluesoft:#eaf0f6;
 --amber:#8a6415;--ambersoft:#faf2dd;--green:#38684c;--greensoft:#eaf2ec}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;color-scheme:light}
 body{margin:0;background:var(--paper);color:var(--ink);font-size:15px;line-height:1.8;
 font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
 -webkit-font-smoothing:antialiased}
@@ -103,15 +103,6 @@ footer{border-top:1px solid var(--line);padding:18px 0 40px;color:var(--muted);f
   header{padding:0 0 16px}
   .card,.quiz{break-inside:avoid}
   section{break-inside:avoid}
-}
-@media(prefers-color-scheme:dark){
-  :root{--ink:#eceae4;--ink2:#c2c0b9;--muted:#8e8c86;--paper:#17171a;--card:#1f1f23;
-  --line:#35343a;--accent:#e08478;--soft:#332421;--blue:#96bce4;--bluesoft:#202c3a;
-  --amber:#d8ad58;--ambersoft:#312a1c;--green:#7fbf9a;--greensoft:#203026}
-  th{background:#26262b;color:var(--ink)}
-  .opts span{background:#19191d}
-  #search,.btn{color:var(--ink)}
-  .tag.hl,.card-top .n{background:var(--soft)}
 }
 """
 
