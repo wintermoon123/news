@@ -13,7 +13,7 @@
 ## 更新方式
 
 1. 按上述命名规则写入新的 Markdown 周报；
-2. 运行 `build_news_page.py` 生成同命名 HTML，并同步为 `index.html`；
+2. 运行 `python3 build_news_page.py "时政周报（YYYY.MM.DD-YYYY.MM.DD）.md"` 生成同命名 HTML，并把该 HTML 复制为 `index.html`；
 3. 推送到 `main` 分支，GitHub Pages 自动重新构建。
 
-`.nojekyll` 用于关闭 Jekyll 构建，确保中文文件名与静态 HTML 原样发布。
+`build_news_page.py` 为无第三方依赖的静态页面生成器（目录、考点搜索、答案折叠、打印、深色模式）。`.nojekyll` 用于关闭 Jekyll 构建，确保中文文件名与静态 HTML 原样发布。
